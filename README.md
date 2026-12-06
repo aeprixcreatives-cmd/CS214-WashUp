@@ -1,7 +1,4 @@
-# WashUp - Laundry Order & Pickup Manager
 
-**Demo and walkthrough video:** [Watch on YouTube](https://www.youtube.com/watch?v=REPLACE_WITH_YOUR_VIDEO_ID)  
-_Note before submitting: Upload your 10 to 15 minute demo and codebase walkthrough video to YouTube as **Unlisted** or **Public**, replace `REPLACE_WITH_YOUR_VIDEO_ID` above with the real link, test the link in an incognito/private browser window, and re-zip._
 
 ## Team Information
 
