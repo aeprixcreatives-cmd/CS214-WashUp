@@ -1,0 +1,275 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 1070" width="1360" height="1070">
+<defs>
+  <style>
+    text { font-family: "Segoe UI", Arial, Helvetica, sans-serif; fill: #1F2937; }
+    .pkg-title { font-size: 12px; font-weight: 700; fill: #475569; }
+    .cls-stereo { font-size: 11px; fill: #475569; text-anchor: middle; }
+    .cls-name { font-size: 13px; font-weight: 700; fill: #0F172A; text-anchor: middle; }
+    .cls-abs { font-size: 13px; font-weight: 700; font-style: italic; fill: #0F172A; text-anchor: middle; }
+    .cls-item { font-size: 11px; fill: #1F2937; }
+    .cls-item-abs { font-size: 11px; font-style: italic; fill: #1F2937; }
+    .rel-label { font-size: 10.5px; fill: #475569; text-anchor: middle; }
+    .win-title { font-size: 12px; font-weight: 600; fill: #111827; }
+    .ui-text { font-size: 11.5px; fill: #1F2937; }
+    .ui-muted { font-size: 11px; fill: #6B7280; }
+    .ui-err { font-size: 11px; fill: #B91C1C; font-weight: 600; }
+    .ui-hdr { font-size: 11.5px; font-weight: 700; fill: #111827; }
+    .btn-text { font-size: 11.5px; font-weight: 600; fill: #1F2937; text-anchor: middle; }
+    .btn-primary-text { font-size: 11.5px; font-weight: 600; fill: #FFFFFF; text-anchor: middle; }
+  </style>
+  <marker id="arrow-open" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M2,2 L10,6 L2,10" fill="none" stroke="#334155" stroke-width="1.6"/>
+  </marker>
+  <marker id="arrow-inherit" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+    <polygon points="1,2 13,7 1,12" fill="#FFFFFF" stroke="#334155" stroke-width="1.6"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="1360" height="1070" fill="#FFFFFF"/>
+<rect x="20" y="20" width="740" height="645" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="5,3"/>
+<text x="32" y="40" class="pkg-title">package model</text>
+<rect x="785" y="20" width="555" height="300" rx="6" fill="#FEF2F2" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="5,3"/>
+<text x="797" y="40" class="pkg-title">package exceptions</text>
+<rect x="785" y="340" width="555" height="345" rx="6" fill="#F0FDF4" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="5,3"/>
+<text x="797" y="360" class="pkg-title">package storage</text>
+<rect x="20" y="705" width="510" height="340" rx="6" fill="#FFFBEB" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="5,3"/>
+<text x="32" y="725" class="pkg-title">package service</text>
+<rect x="555" y="705" width="785" height="340" rx="6" fill="#EFF6FF" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="5,3"/>
+<text x="567" y="725" class="pkg-title">package gui &amp; Main</text>
+<rect x="40" y="42" width="235" height="144" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<rect x="40" y="42" width="235" height="40" rx="4" fill="#E0F2FE" stroke="#334155" stroke-width="1.4"/>
+<line x1="40" y1="82" x2="275" y2="82" stroke="#334155" stroke-width="1.2"/>
+<text x="157" y="57" class="cls-stereo">&lt;&lt;interface&gt;&gt;</text>
+<text x="157" y="74" class="cls-name">Payable</text>
+<line x1="40" y1="96" x2="275" y2="96" stroke="#94A3B8" stroke-width="1.0"/>
+<text x="48" y="110" class="cls-item-abs">+computeTotal() : double</text>
+<text x="48" y="126" class="cls-item-abs">+isPaid() : boolean</text>
+<text x="48" y="142" class="cls-item-abs">+getAmountPaid() : double</text>
+<text x="48" y="158" class="cls-item-abs">+markPaid() : void</text>
+<text x="48" y="174" class="cls-item-abs">+markPaid(discountPct : double) : void</text>
+<rect x="595" y="42" width="150" height="112" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<rect x="595" y="42" width="150" height="40" rx="4" fill="#E2E8F0" stroke="#334155" stroke-width="1.4"/>
+<line x1="595" y1="82" x2="745" y2="82" stroke="#334155" stroke-width="1.2"/>
+<text x="670" y="57" class="cls-stereo">&lt;&lt;enum&gt;&gt;</text>
+<text x="670" y="74" class="cls-name">OrderStatus</text>
+<text x="603" y="96" class="cls-item">RECEIVED</text>
+<text x="603" y="112" class="cls-item">READY</text>
+<text x="603" y="128" class="cls-item">CLAIMED</text>
+<line x1="595" y1="140" x2="745" y2="140" stroke="#94A3B8" stroke-width="1.0"/>
+<rect x="295" y="130" width="285" height="316" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<rect x="295" y="130" width="285" height="40" rx="4" fill="#E2E8F0" stroke="#334155" stroke-width="1.4"/>
+<line x1="295" y1="170" x2="580" y2="170" stroke="#334155" stroke-width="1.2"/>
+<text x="437" y="145" class="cls-stereo">&lt;&lt;abstract&gt;&gt;</text>
+<text x="437" y="162" class="cls-abs">LaundryOrder</text>
+<text x="303" y="184" class="cls-item">-final orderId : String</text>
+<text x="303" y="200" class="cls-item">-customerName : String</text>
+<text x="303" y="216" class="cls-item">-status : OrderStatus</text>
+<text x="303" y="232" class="cls-item">-paid : boolean</text>
+<text x="303" y="248" class="cls-item">-discountPercent : double</text>
+<text x="303" y="264" class="cls-item">-amountPaid : double</text>
+<text x="303" y="280" class="cls-item">-createdDate : LocalDate</text>
+<line x1="295" y1="292" x2="580" y2="292" stroke="#94A3B8" stroke-width="1.0"/>
+<text x="303" y="306" class="cls-item-abs">+serviceType() : String</text>
+<text x="303" y="322" class="cls-item-abs">+computeBaseCost() : double</text>
+<text x="303" y="338" class="cls-item-abs">+specSummary() : String</text>
+<text x="303" y="354" class="cls-item-abs">+setSpec(raw : String) : void</text>
+<text x="303" y="370" class="cls-item">+computeTotal() : double</text>
+<text x="303" y="386" class="cls-item">+markPaid() : void</text>
+<text x="303" y="402" class="cls-item">+markPaid(discountPct : double) : void</text>
+<text x="303" y="418" class="cls-item">+compareTo(other : LaundryOrder) : int</text>
+<text x="303" y="434" class="cls-item">+toCsv() : String</text>
+<rect x="38" y="505" width="215" height="128" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<rect x="38" y="505" width="215" height="28" rx="4" fill="#E2E8F0" stroke="#334155" stroke-width="1.4"/>
+<line x1="38" y1="533" x2="253" y2="533" stroke="#334155" stroke-width="1.2"/>
+<text x="145" y="524" class="cls-name">WashDryFoldOrder</text>
+<text x="46" y="547" class="cls-item">-weightKg : double</text>
+<line x1="38" y1="559" x2="253" y2="559" stroke="#94A3B8" stroke-width="1.0"/>
+<text x="46" y="573" class="cls-item">+serviceType() : String</text>
+<text x="46" y="589" class="cls-item">+computeBaseCost() : double</text>
+<text x="46" y="605" class="cls-item">+specSummary() : String</text>
+<text x="46" y="621" class="cls-item">+setSpec(raw : String) : void</text>
+<rect x="278" y="505" width="225" height="128" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<rect x="278" y="505" width="225" height="28" rx="4" fill="#E2E8F0" stroke="#334155" stroke-width="1.4"/>
+<line x1="278" y1="533" x2="503" y2="533" stroke="#334155" stroke-width="1.2"/>
+<text x="390" y="524" class="cls-name">DryCleanOrder</text>
+<text x="286" y="547" class="cls-item">-garmentCount : int</text>
+<line x1="278" y1="559" x2="503" y2="559" stroke="#94A3B8" stroke-width="1.0"/>
+<text x="286" y="573" class="cls-item">+serviceType() : String</text>
+<text x="286" y="589" class="cls-item">+computeBaseCost() : double</text>
+<text x="286" y="605" class="cls-item">+specSummary() : String</text>
+<text x="286" y="621" class="cls-item">+setSpec(raw : String) : void</text>
+<rect x="528" y="505" width="215" height="128" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<rect x="528" y="505" width="215" height="28" rx="4" fill="#E2E8F0" stroke="#334155" stroke-width="1.4"/>
+<line x1="528" y1="533" x2="743" y2="533" stroke="#334155" stroke-width="1.2"/>
+<text x="635" y="524" class="cls-name">ComforterOrder</text>
+<text x="536" y="547" class="cls-item">-sizeTier : String</text>
+<line x1="528" y1="559" x2="743" y2="559" stroke="#94A3B8" stroke-width="1.0"/>
+<text x="536" y="573" class="cls-item">+serviceType() : String</text>
+<text x="536" y="589" class="cls-item">+computeBaseCost() : double</text>
+<text x="536" y="605" class="cls-item">+specSummary() : String</text>
+<text x="536" y="621" class="cls-item">+setSpec(raw : String) : void</text>
+<rect x="40" y="235" width="225" height="132" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<rect x="40" y="235" width="225" height="28" rx="4" fill="#F1F5F9" stroke="#334155" stroke-width="1.4"/>
+<line x1="40" y1="263" x2="265" y2="263" stroke="#334155" stroke-width="1.2"/>
+<text x="152" y="254" class="cls-name">Validator</text>
+<line x1="40" y1="277" x2="265" y2="277" stroke="#94A3B8" stroke-width="1.0"/>
+<text x="48" y="291" class="cls-item">+requireOrderId(id : String) : String</text>
+<text x="48" y="307" class="cls-item">+requireName(name : String) : String</text>
+<text x="48" y="323" class="cls-item">+requireWeight(w : double) : double</text>
+<text x="48" y="339" class="cls-item">+requireGarments(c : int) : int</text>
+<text x="48" y="355" class="cls-item">+requireSizeTier(t : String) : String</text>
+<rect x="595" y="195" width="150" height="84" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<rect x="595" y="195" width="150" height="28" rx="4" fill="#F1F5F9" stroke="#334155" stroke-width="1.4"/>
+<line x1="595" y1="223" x2="745" y2="223" stroke="#334155" stroke-width="1.2"/>
+<text x="670" y="214" class="cls-name">OrderFactory</text>
+<line x1="595" y1="237" x2="745" y2="237" stroke="#94A3B8" stroke-width="1.0"/>
+<text x="603" y="251" class="cls-item">+create(...) : LaundryOrder</text>
+<text x="603" y="267" class="cls-item">+fromCsv(line : String)</text>
+<rect x="945" y="45" width="235" height="68" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<rect x="945" y="45" width="235" height="28" rx="4" fill="#FEE2E2" stroke="#334155" stroke-width="1.4"/>
+<line x1="945" y1="73" x2="1180" y2="73" stroke="#334155" stroke-width="1.2"/>
+<text x="1062" y="64" class="cls-name">LaundryException</text>
+<line x1="945" y1="87" x2="1180" y2="87" stroke="#94A3B8" stroke-width="1.0"/>
+<text x="953" y="101" class="cls-item">+LaundryException(msg : String)</text>
+<rect x="805" y="148" width="245" height="34" rx="4" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.2"/>
+<text x="927" y="169" class="cls-name" style="font-size:11.5px">DuplicateOrderIdException</text>
+<rect x="1070" y="148" width="245" height="34" rx="4" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.2"/>
+<text x="1192" y="169" class="cls-name" style="font-size:11.5px">OrderNotFoundException</text>
+<rect x="805" y="208" width="245" height="34" rx="4" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.2"/>
+<text x="927" y="229" class="cls-name" style="font-size:11.5px">InvalidOrderDataException</text>
+<rect x="1070" y="208" width="245" height="34" rx="4" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.2"/>
+<text x="1192" y="229" class="cls-name" style="font-size:11.5px">OrderAlreadyClaimedException</text>
+<rect x="920" y="266" width="285" height="34" rx="4" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.2"/>
+<text x="1062" y="287" class="cls-name" style="font-size:11.5px">InvalidStatusTransitionException</text>
+<line x1="927" y1="148" x2="1020" y2="115" stroke="#334155" stroke-width="1.2" marker-end="url(#arrow-inherit)"/>
+<line x1="1192" y1="148" x2="1100" y2="115" stroke="#334155" stroke-width="1.2" marker-end="url(#arrow-inherit)"/>
+<rect x="805" y="368" width="250" height="176" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<rect x="805" y="368" width="250" height="40" rx="4" fill="#DCFCE7" stroke="#334155" stroke-width="1.4"/>
+<line x1="805" y1="408" x2="1055" y2="408" stroke="#334155" stroke-width="1.2"/>
+<text x="930" y="383" class="cls-stereo">&lt;&lt;interface&gt;&gt;</text>
+<text x="930" y="400" class="cls-name">OrderStore</text>
+<line x1="805" y1="422" x2="1055" y2="422" stroke="#94A3B8" stroke-width="1.0"/>
+<text x="813" y="436" class="cls-item-abs">+add(o : LaundryOrder) : void</text>
+<text x="813" y="452" class="cls-item-abs">+findById(id : String) : LaundryOrder</text>
+<text x="813" y="468" class="cls-item-abs">+findAll() : List&amp;lt;LaundryOrder&amp;gt;</text>
+<text x="813" y="484" class="cls-item-abs">+search(q : String, st : OrderStatus)</text>
+<text x="813" y="500" class="cls-item-abs">+update(o : LaundryOrder) : void</text>
+<text x="813" y="516" class="cls-item-abs">+delete(id : String) : void</text>
+<text x="813" y="532" class="cls-item-abs">+save() : void</text>
+<rect x="1085" y="368" width="235" height="96" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<rect x="1085" y="368" width="235" height="28" rx="4" fill="#E2E8F0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1085" y1="396" x2="1320" y2="396" stroke="#334155" stroke-width="1.2"/>
+<text x="1202" y="387" class="cls-name">MemoryOrderStore</text>
+<text x="1093" y="410" class="cls-item">#orders : List&amp;lt;LaundryOrder&amp;gt;</text>
+<line x1="1085" y1="422" x2="1320" y2="422" stroke="#94A3B8" stroke-width="1.0"/>
+<text x="1093" y="436" class="cls-item">+add(o : LaundryOrder) : void</text>
+<text x="1093" y="452" class="cls-item">+findAll() : List&amp;lt;LaundryOrder&amp;gt;</text>
+<rect x="1085" y="498" width="235" height="112" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<rect x="1085" y="498" width="235" height="28" rx="4" fill="#E2E8F0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1085" y1="526" x2="1320" y2="526" stroke="#334155" stroke-width="1.2"/>
+<text x="1202" y="517" class="cls-name">FileOrderStore</text>
+<text x="1093" y="540" class="cls-item">-ordersFile : Path</text>
+<line x1="1085" y1="552" x2="1320" y2="552" stroke="#94A3B8" stroke-width="1.0"/>
+<text x="1093" y="566" class="cls-item">+load() : List&amp;lt;String&amp;gt;</text>
+<text x="1093" y="582" class="cls-item">+save() : void</text>
+<text x="1093" y="598" class="cls-item">+exportBackup(dest : Path) : void</text>
+<rect x="805" y="578" width="250" height="96" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<rect x="805" y="578" width="250" height="28" rx="4" fill="#E2E8F0" stroke="#334155" stroke-width="1.4"/>
+<line x1="805" y1="606" x2="1055" y2="606" stroke="#334155" stroke-width="1.2"/>
+<text x="930" y="597" class="cls-name">ActivityLog</text>
+<text x="813" y="620" class="cls-item">-logFile : Path</text>
+<line x1="805" y1="632" x2="1055" y2="632" stroke="#94A3B8" stroke-width="1.0"/>
+<text x="813" y="646" class="cls-item">+record(action, order, note) : void</text>
+<text x="813" y="662" class="cls-item">+readAll() : List&amp;lt;String[]&amp;gt;</text>
+<rect x="45" y="740" width="460" height="224" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<rect x="45" y="740" width="460" height="28" rx="4" fill="#FEF3C7" stroke="#334155" stroke-width="1.4"/>
+<line x1="45" y1="768" x2="505" y2="768" stroke="#334155" stroke-width="1.2"/>
+<text x="275" y="759" class="cls-name">LaundryService</text>
+<text x="53" y="782" class="cls-item">-store : OrderStore</text>
+<text x="53" y="798" class="cls-item">-activityLog : ActivityLog</text>
+<line x1="45" y1="810" x2="505" y2="810" stroke="#94A3B8" stroke-width="1.0"/>
+<text x="53" y="824" class="cls-item">+createOrder(...) : LaundryOrder</text>
+<text x="53" y="840" class="cls-item">+updateOrder(...) : void</text>
+<text x="53" y="856" class="cls-item">+markReady(id : String) : LaundryOrder</text>
+<text x="53" y="872" class="cls-item">+claimOrder(id : String, discountPct : double) : LaundryOrder</text>
+<text x="53" y="888" class="cls-item">+deleteOrder(id : String) : void</text>
+<text x="53" y="904" class="cls-item">+totalExpectedRevenue() : double  [polymorphic loop]</text>
+<text x="53" y="920" class="cls-item">+totalPendingBalance() : double   [polymorphic loop]</text>
+<text x="53" y="936" class="cls-item">+buildCategorySummary() : Map&amp;lt;String, double[]&amp;gt;</text>
+<text x="53" y="952" class="cls-item">+topOrders(limit : int) : List&amp;lt;LaundryOrder&amp;gt;</text>
+<rect x="580" y="740" width="210" height="68" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<rect x="580" y="740" width="210" height="28" rx="4" fill="#DBEAFE" stroke="#334155" stroke-width="1.4"/>
+<line x1="580" y1="768" x2="790" y2="768" stroke="#334155" stroke-width="1.2"/>
+<text x="685" y="759" class="cls-name">Main</text>
+<line x1="580" y1="782" x2="790" y2="782" stroke="#94A3B8" stroke-width="1.0"/>
+<text x="588" y="796" class="cls-item">+main(args : String[]) : void</text>
+<rect x="815" y="740" width="240" height="144" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<rect x="815" y="740" width="240" height="28" rx="4" fill="#DBEAFE" stroke="#334155" stroke-width="1.4"/>
+<line x1="815" y1="768" x2="1055" y2="768" stroke="#334155" stroke-width="1.2"/>
+<text x="935" y="759" class="cls-name">MainWindow</text>
+<text x="823" y="782" class="cls-item">-service : LaundryService</text>
+<text x="823" y="798" class="cls-item">-orderTable : JTable</text>
+<line x1="815" y1="810" x2="1055" y2="810" stroke="#94A3B8" stroke-width="1.0"/>
+<text x="823" y="824" class="cls-item">+refreshTable() : void</text>
+<text x="823" y="840" class="cls-item">+onNewOrder() : void</text>
+<text x="823" y="856" class="cls-item">+onMarkReady() : void</text>
+<text x="823" y="872" class="cls-item">+onClaimOrder() : void</text>
+<rect x="1080" y="735" width="240" height="84" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<rect x="1080" y="735" width="240" height="28" rx="4" fill="#DBEAFE" stroke="#334155" stroke-width="1.4"/>
+<line x1="1080" y1="763" x2="1320" y2="763" stroke="#334155" stroke-width="1.2"/>
+<text x="1200" y="754" class="cls-name">WashUpQuotes</text>
+<line x1="1080" y1="777" x2="1320" y2="777" stroke="#94A3B8" stroke-width="1.0"/>
+<text x="1088" y="791" class="cls-item">+randomStartupQuote() : String</text>
+<text x="1088" y="807" class="cls-item">+addedNote(o : LaundryOrder)</text>
+<rect x="1080" y="815" width="240" height="100" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<rect x="1080" y="815" width="240" height="28" rx="4" fill="#DBEAFE" stroke="#334155" stroke-width="1.4"/>
+<line x1="1080" y1="843" x2="1320" y2="843" stroke="#334155" stroke-width="1.2"/>
+<text x="1200" y="834" class="cls-name">WashUpTheme</text>
+<line x1="1080" y1="857" x2="1320" y2="857" stroke="#94A3B8" stroke-width="1.0"/>
+<text x="1088" y="871" class="cls-item">+createAppIcon(sz : int) : Image</text>
+<text x="1088" y="887" class="cls-item">+createHeaderBanner(...) : JPanel</text>
+<text x="1088" y="903" class="cls-item">+styleTable(t : JTable) : void</text>
+<rect x="580" y="910" width="175" height="80" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<rect x="580" y="910" width="175" height="28" rx="4" fill="#DBEAFE" stroke="#334155" stroke-width="1.4"/>
+<line x1="580" y1="938" x2="755" y2="938" stroke="#334155" stroke-width="1.2"/>
+<text x="667" y="929" class="cls-name">OrderDialog</text>
+<text x="588" y="952" class="cls-item">-service : LaundryService</text>
+<line x1="580" y1="964" x2="755" y2="964" stroke="#94A3B8" stroke-width="1.0"/>
+<text x="588" y="978" class="cls-item">+showDialog() : void</text>
+<rect x="770" y="910" width="175" height="80" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<rect x="770" y="910" width="175" height="28" rx="4" fill="#DBEAFE" stroke="#334155" stroke-width="1.4"/>
+<line x1="770" y1="938" x2="945" y2="938" stroke="#334155" stroke-width="1.2"/>
+<text x="857" y="929" class="cls-name">ClaimPaymentDialog</text>
+<text x="778" y="952" class="cls-item">-service : LaundryService</text>
+<line x1="770" y1="964" x2="945" y2="964" stroke="#94A3B8" stroke-width="1.0"/>
+<text x="778" y="978" class="cls-item">+showDialog() : void</text>
+<rect x="965" y="910" width="175" height="80" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<rect x="965" y="910" width="175" height="28" rx="4" fill="#DBEAFE" stroke="#334155" stroke-width="1.4"/>
+<line x1="965" y1="938" x2="1140" y2="938" stroke="#334155" stroke-width="1.2"/>
+<text x="1052" y="929" class="cls-name">ActivityLogDialog</text>
+<text x="973" y="952" class="cls-item">-service : LaundryService</text>
+<line x1="965" y1="964" x2="1140" y2="964" stroke="#94A3B8" stroke-width="1.0"/>
+<text x="973" y="978" class="cls-item">+showDialog() : void</text>
+<rect x="1150" y="910" width="175" height="80" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<rect x="1150" y="910" width="175" height="28" rx="4" fill="#DBEAFE" stroke="#334155" stroke-width="1.4"/>
+<line x1="1150" y1="938" x2="1325" y2="938" stroke="#334155" stroke-width="1.2"/>
+<text x="1237" y="929" class="cls-name">SummaryReportDialog</text>
+<text x="1158" y="952" class="cls-item">-service : LaundryService</text>
+<line x1="1150" y1="964" x2="1325" y2="964" stroke="#94A3B8" stroke-width="1.0"/>
+<text x="1158" y="978" class="cls-item">+showDialog() : void</text>
+<path d="M295,180 L282,180 L282,115 L275,115" fill="none" stroke="#334155" stroke-width="1.3" stroke-dasharray="5,3" marker-end="url(#arrow-inherit)"/>
+<line x1="580" y1="155" x2="645" y2="128" stroke="#334155" stroke-width="1.2" marker-end="url(#arrow-open)"/>
+<path d="M145,505 L145,478 L385,478 L385,446" fill="none" stroke="#334155" stroke-width="1.3" marker-end="url(#arrow-inherit)"/>
+<line x1="390" y1="505" x2="435" y2="446" stroke="#334155" stroke-width="1.3" marker-end="url(#arrow-inherit)"/>
+<path d="M635,505 L635,478 L485,478 L485,446" fill="none" stroke="#334155" stroke-width="1.3" marker-end="url(#arrow-inherit)"/>
+<line x1="1085" y1="405" x2="1055" y2="405" stroke="#334155" stroke-width="1.3" stroke-dasharray="5,3" marker-end="url(#arrow-inherit)"/>
+<line x1="1202" y1="498" x2="1202" y2="452" stroke="#334155" stroke-width="1.3" marker-end="url(#arrow-inherit)"/>
+<path d="M505,805 L542,805 L542,425 L805,425" fill="none" stroke="#334155" stroke-width="1.3" marker-end="url(#arrow-open)"/>
+<text x="670" y="417" class="rel-label">depends on interface</text>
+<line x1="815" y1="818" x2="505" y2="818" stroke="#334155" stroke-width="1.3" marker-end="url(#arrow-open)"/>
+<text x="655" y="833" class="rel-label">uses service</text>
+<line x1="790" y1="780" x2="815" y2="780" stroke="#334155" stroke-width="1.3" marker-end="url(#arrow-open)"/>
+<line x1="880" y1="864" x2="668" y2="910" stroke="#334155" stroke-width="1.2" marker-end="url(#arrow-open)"/>
+<line x1="910" y1="864" x2="858" y2="910" stroke="#334155" stroke-width="1.2" marker-end="url(#arrow-open)"/>
+<line x1="955" y1="864" x2="1050" y2="910" stroke="#334155" stroke-width="1.2" marker-end="url(#arrow-open)"/>
+<line x1="1000" y1="864" x2="1235" y2="910" stroke="#334155" stroke-width="1.2" marker-end="url(#arrow-open)"/>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 500" width="940" height="500">
+<defs>
+  <style>
+    text { font-family: "Segoe UI", Arial, Helvetica, sans-serif; fill: #1F2937; }
+    .pkg-title { font-size: 12px; font-weight: 700; fill: #475569; }
+    .cls-stereo { font-size: 11px; fill: #475569; text-anchor: middle; }
+    .cls-name { font-size: 13px; font-weight: 700; fill: #0F172A; text-anchor: middle; }
+    .cls-abs { font-size: 13px; font-weight: 700; font-style: italic; fill: #0F172A; text-anchor: middle; }
+    .cls-item { font-size: 11px; fill: #1F2937; }
+    .cls-item-abs { font-size: 11px; font-style: italic; fill: #1F2937; }
+    .rel-label { font-size: 10.5px; fill: #475569; text-anchor: middle; }
+    .win-title { font-size: 12px; font-weight: 600; fill: #111827; }
+    .ui-text { font-size: 11.5px; fill: #1F2937; }
+    .ui-muted { font-size: 11px; fill: #6B7280; }
+    .ui-err { font-size: 11px; fill: #B91C1C; font-weight: 600; }
+    .ui-hdr { font-size: 11.5px; font-weight: 700; fill: #111827; }
+    .btn-text { font-size: 11.5px; font-weight: 600; fill: #1F2937; text-anchor: middle; }
+    .btn-primary-text { font-size: 11.5px; font-weight: 600; fill: #FFFFFF; text-anchor: middle; }
+  </style>
+  <marker id="arrow-open" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M2,2 L10,6 L2,10" fill="none" stroke="#334155" stroke-width="1.6"/>
+  </marker>
+  <marker id="arrow-inherit" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+    <polygon points="1,2 13,7 1,12" fill="#FFFFFF" stroke="#334155" stroke-width="1.6"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="940" height="500" fill="#FFFFFF"/>
+<rect x="40" y="195" width="175" height="58" rx="6" fill="#F1F5F9" stroke="#334155" stroke-width="1.5"/>
+<text x="127" y="219" class="cls-name" style="font-size:12.5px">Main.main()</text>
+<text x="127" y="237" class="ui-muted" text-anchor="middle">Load orders.csv</text>
+<rect x="40" y="60" width="175" height="58" rx="6" fill="#FEF2F2" stroke="#334155" stroke-width="1.5"/>
+<text x="127" y="84" class="cls-name" style="font-size:12.5px">Warning Dialog</text>
+<text x="127" y="102" class="ui-muted" text-anchor="middle">Damaged CSV lines</text>
+<rect x="345" y="190" width="230" height="68" rx="6" fill="#DBEAFE" stroke="#334155" stroke-width="1.5"/>
+<text x="460" y="214" class="cls-name" style="font-size:12.5px">MainWindow</text>
+<text x="460" y="232" class="ui-muted" text-anchor="middle">Hub: Table, Search, Actions</text>
+<rect x="690" y="35" width="210" height="58" rx="6" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="795" y="59" class="cls-name" style="font-size:12.5px">OrderDialog</text>
+<text x="795" y="77" class="ui-muted" text-anchor="middle">Add / Edit Order</text>
+<rect x="690" y="118" width="210" height="58" rx="6" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="795" y="142" class="cls-name" style="font-size:12.5px">ClaimPaymentDialog</text>
+<text x="795" y="160" class="ui-muted" text-anchor="middle">Discount &amp; Pay / Claim</text>
+<rect x="690" y="202" width="210" height="58" rx="6" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="795" y="226" class="cls-name" style="font-size:12.5px">ActivityLogDialog</text>
+<text x="795" y="244" class="ui-muted" text-anchor="middle">Audit History Table</text>
+<rect x="690" y="286" width="210" height="58" rx="6" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="795" y="310" class="cls-name" style="font-size:12.5px">SummaryReportDialog</text>
+<text x="795" y="328" class="ui-muted" text-anchor="middle">Polymorphic Totals &amp; Top 5</text>
+<rect x="690" y="370" width="210" height="58" rx="6" fill="#F8FAFC" stroke="#334155" stroke-width="1.5"/>
+<text x="795" y="394" class="cls-name" style="font-size:12.5px">Confirm / Info Dialogs</text>
+<text x="795" y="412" class="ui-muted" text-anchor="middle">Delete Confirm, Mark Ready</text>
+<rect x="355" y="370" width="210" height="58" rx="6" fill="#F8FAFC" stroke="#334155" stroke-width="1.5"/>
+<text x="460" y="394" class="cls-name" style="font-size:12.5px">JFileChooser</text>
+<text x="460" y="412" class="ui-muted" text-anchor="middle">Export CSV Backup</text>
+<line x1="215" y1="224" x2="345" y2="224" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow-open)"/>
+<text x="280" y="216" class="rel-label">starts</text>
+<line x1="127" y1="195" x2="127" y2="118" stroke="#991B1B" stroke-width="1.3" stroke-dasharray="4,3" marker-end="url(#arrow-open)"/>
+<text x="175" y="158" class="rel-label">if skipped</text>
+<line x1="215" y1="89" x2="380" y2="190" stroke="#334155" stroke-width="1.3" marker-end="url(#arrow-open)"/>
+<line x1="575" y1="224" x2="690" y2="64" stroke="#334155" stroke-width="1.4" marker-end="url(#arrow-open)" marker-start="url(#arrow-open)"/>
+<text x="633" y="139" class="rel-label">New / Edit</text>
+<line x1="575" y1="224" x2="690" y2="147" stroke="#334155" stroke-width="1.4" marker-end="url(#arrow-open)" marker-start="url(#arrow-open)"/>
+<text x="633" y="180" class="rel-label">Pay &amp; Claim</text>
+<line x1="575" y1="224" x2="690" y2="231" stroke="#334155" stroke-width="1.4" marker-end="url(#arrow-open)" marker-start="url(#arrow-open)"/>
+<text x="633" y="222" class="rel-label">History</text>
+<line x1="575" y1="224" x2="690" y2="315" stroke="#334155" stroke-width="1.4" marker-end="url(#arrow-open)" marker-start="url(#arrow-open)"/>
+<text x="633" y="264" class="rel-label">Summary</text>
+<line x1="575" y1="224" x2="690" y2="399" stroke="#334155" stroke-width="1.4" marker-end="url(#arrow-open)" marker-start="url(#arrow-open)"/>
+<text x="633" y="306" class="rel-label">Delete / Ready</text>
+<line x1="460" y1="258" x2="460" y2="370" stroke="#334155" stroke-width="1.4" marker-end="url(#arrow-open)" marker-start="url(#arrow-open)"/>
+<text x="505" y="318" class="rel-label">Backup CSV</text>
+</svg>

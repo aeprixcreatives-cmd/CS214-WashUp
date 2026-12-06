@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 410" width="660" height="410">
+<defs>
+  <style>
+    text { font-family: "Segoe UI", Arial, Helvetica, sans-serif; fill: #1F2937; }
+    .pkg-title { font-size: 12px; font-weight: 700; fill: #475569; }
+    .cls-stereo { font-size: 11px; fill: #475569; text-anchor: middle; }
+    .cls-name { font-size: 13px; font-weight: 700; fill: #0F172A; text-anchor: middle; }
+    .cls-abs { font-size: 13px; font-weight: 700; font-style: italic; fill: #0F172A; text-anchor: middle; }
+    .cls-item { font-size: 11px; fill: #1F2937; }
+    .cls-item-abs { font-size: 11px; font-style: italic; fill: #1F2937; }
+    .rel-label { font-size: 10.5px; fill: #475569; text-anchor: middle; }
+    .win-title { font-size: 12px; font-weight: 600; fill: #111827; }
+    .ui-text { font-size: 11.5px; fill: #1F2937; }
+    .ui-muted { font-size: 11px; fill: #6B7280; }
+    .ui-err { font-size: 11px; fill: #B91C1C; font-weight: 600; }
+    .ui-hdr { font-size: 11.5px; font-weight: 700; fill: #111827; }
+    .btn-text { font-size: 11.5px; font-weight: 600; fill: #1F2937; text-anchor: middle; }
+    .btn-primary-text { font-size: 11.5px; font-weight: 600; fill: #FFFFFF; text-anchor: middle; }
+  </style>
+  <marker id="arrow-open" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M2,2 L10,6 L2,10" fill="none" stroke="#334155" stroke-width="1.6"/>
+  </marker>
+  <marker id="arrow-inherit" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+    <polygon points="1,2 13,7 1,12" fill="#FFFFFF" stroke="#334155" stroke-width="1.6"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="660" height="410" fill="#FFFFFF"/>
+<rect x="20" y="15" width="620" height="380" rx="4" fill="#F3F4F6" stroke="#4B5563" stroke-width="1.5"/>
+<rect x="20" y="15" width="620" height="30" rx="4" fill="#E5E7EB" stroke="#4B5563" stroke-width="1.2"/>
+<text x="32" y="34" class="win-title">WashUp - Summary &amp; Revenue Report</text>
+<rect x="568" y="21" width="18" height="18" rx="2" fill="#F9FAFB" stroke="#9CA3AF" stroke-width="1"/>
+<text x="577" y="34" class="ui-muted" text-anchor="middle">_</text>
+<rect x="590" y="21" width="18" height="18" rx="2" fill="#F9FAFB" stroke="#9CA3AF" stroke-width="1"/>
+<text x="599" y="34" class="ui-muted" text-anchor="middle">[]</text>
+<rect x="612" y="21" width="18" height="18" rx="2" fill="#F9FAFB" stroke="#9CA3AF" stroke-width="1"/>
+<text x="621" y="34" class="ui-muted" text-anchor="middle">X</text>
+<text x="36" y="68" class="ui-hdr">Service Category Breakdown (Polymorphic Loop)</text>
+<rect x="36" y="78" width="588" height="106" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.2"/>
+<rect x="36" y="78" width="588" height="24" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1"/>
+<text x="46" y="94" class="ui-hdr">Service Type</text>
+<text x="200" y="94" class="ui-hdr">Orders</text>
+<text x="295" y="94" class="ui-hdr">Expected Total</text>
+<text x="460" y="94" class="ui-hdr">Average / Order</text>
+<line x1="36" y1="128" x2="624" y2="128" stroke="#E5E7EB" stroke-width="1"/>
+<text x="46" y="119" class="ui-text">Wash-Dry-Fold</text>
+<text x="200" y="119" class="ui-text">2</text>
+<text x="295" y="119" class="ui-text">PHP 297.50</text>
+<text x="460" y="119" class="ui-text">PHP 148.75</text>
+<line x1="36" y1="154" x2="624" y2="154" stroke="#E5E7EB" stroke-width="1"/>
+<text x="46" y="145" class="ui-text">Dry Clean</text>
+<text x="200" y="145" class="ui-text">2</text>
+<text x="295" y="145" class="ui-text">PHP 660.00</text>
+<text x="460" y="145" class="ui-text">PHP 330.00</text>
+<line x1="36" y1="180" x2="624" y2="180" stroke="#E5E7EB" stroke-width="1"/>
+<text x="46" y="171" class="ui-text">Comforter</text>
+<text x="200" y="171" class="ui-text">1</text>
+<text x="295" y="171" class="ui-text">PHP 240.00</text>
+<text x="460" y="171" class="ui-text">PHP 240.00</text>
+<text x="36" y="210" class="ui-hdr">Collected (Claimed): PHP 216.00    |    Pending Balance: PHP 957.50</text>
+<text x="36" y="240" class="ui-hdr">Top Orders by Value (Sorted via Comparable)</text>
+<rect x="36" y="250" width="588" height="92" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="48" y="274" class="ui-text" style="font-family:Consolas,monospace;font-size:11px">1. DCN-002  |  Dry Clean (3 garments)  |  Paolo Villanueva  |  PHP 390.00</text>
+<text x="48" y="298" class="ui-text" style="font-family:Consolas,monospace;font-size:11px">2. DCN-001  |  Dry Clean (2 garments)  |  Elena Reyes       |  PHP 270.00</text>
+<text x="48" y="322" class="ui-text" style="font-family:Consolas,monospace;font-size:11px">3. CMF-001  |  Comforter (Queen)       |  Carlo Mendoza     |  PHP 240.00</text>
+<rect x="534" y="354" width="90" height="26" rx="4" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="579" y="371" class="btn-text">Close</text>
+</svg>

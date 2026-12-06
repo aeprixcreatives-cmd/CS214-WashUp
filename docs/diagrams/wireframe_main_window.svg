@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520">
+<defs>
+  <style>
+    text { font-family: "Segoe UI", Arial, Helvetica, sans-serif; fill: #1F2937; }
+    .pkg-title { font-size: 12px; font-weight: 700; fill: #475569; }
+    .cls-stereo { font-size: 11px; fill: #475569; text-anchor: middle; }
+    .cls-name { font-size: 13px; font-weight: 700; fill: #0F172A; text-anchor: middle; }
+    .cls-abs { font-size: 13px; font-weight: 700; font-style: italic; fill: #0F172A; text-anchor: middle; }
+    .cls-item { font-size: 11px; fill: #1F2937; }
+    .cls-item-abs { font-size: 11px; font-style: italic; fill: #1F2937; }
+    .rel-label { font-size: 10.5px; fill: #475569; text-anchor: middle; }
+    .win-title { font-size: 12px; font-weight: 600; fill: #111827; }
+    .ui-text { font-size: 11.5px; fill: #1F2937; }
+    .ui-muted { font-size: 11px; fill: #6B7280; }
+    .ui-err { font-size: 11px; fill: #B91C1C; font-weight: 600; }
+    .ui-hdr { font-size: 11.5px; font-weight: 700; fill: #111827; }
+    .btn-text { font-size: 11.5px; font-weight: 600; fill: #1F2937; text-anchor: middle; }
+    .btn-primary-text { font-size: 11.5px; font-weight: 600; fill: #FFFFFF; text-anchor: middle; }
+  </style>
+  <marker id="arrow-open" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M2,2 L10,6 L2,10" fill="none" stroke="#334155" stroke-width="1.6"/>
+  </marker>
+  <marker id="arrow-inherit" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+    <polygon points="1,2 13,7 1,12" fill="#FFFFFF" stroke="#334155" stroke-width="1.6"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="920" height="520" fill="#FFFFFF"/>
+<rect x="20" y="15" width="880" height="490" rx="4" fill="#F3F4F6" stroke="#4B5563" stroke-width="1.5"/>
+<rect x="20" y="15" width="880" height="30" rx="4" fill="#E5E7EB" stroke="#4B5563" stroke-width="1.2"/>
+<text x="32" y="34" class="win-title">WashUp - Laundry Order &amp; Pickup Manager</text>
+<rect x="828" y="21" width="18" height="18" rx="2" fill="#F9FAFB" stroke="#9CA3AF" stroke-width="1"/>
+<text x="837" y="34" class="ui-muted" text-anchor="middle">_</text>
+<rect x="850" y="21" width="18" height="18" rx="2" fill="#F9FAFB" stroke="#9CA3AF" stroke-width="1"/>
+<text x="859" y="34" class="ui-muted" text-anchor="middle">[]</text>
+<rect x="872" y="21" width="18" height="18" rx="2" fill="#F9FAFB" stroke="#9CA3AF" stroke-width="1"/>
+<text x="881" y="34" class="ui-muted" text-anchor="middle">X</text>
+<text x="36" y="64" class="ui-muted" style="font-style:italic">Pa-laba na! That chair pile is not going to wash itself.</text>
+<text x="36" y="92" class="ui-text">Search:</text>
+<rect x="86" y="75" width="320" height="24" rx="3" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.1"/>
+<text x="94" y="91" class="ui-muted">Order ID, customer, or service...</text>
+<text x="424" y="92" class="ui-text">Status:</text>
+<rect x="470" y="75" width="130" height="24" rx="3" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.1"/>
+<text x="480" y="91" class="ui-text">All Orders        v</text>
+<rect x="615" y="75" width="80" height="24" rx="4" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="655" y="91" class="btn-text">Search</text>
+<rect x="705" y="75" width="85" height="24" rx="4" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="747" y="91" class="btn-text">Show All</text>
+<rect x="36" y="112" width="848" height="285" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.2"/>
+<rect x="36" y="112" width="848" height="28" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1"/>
+<text x="46" y="130" class="ui-hdr">Order ID</text>
+<text x="145" y="130" class="ui-hdr">Service Type</text>
+<text x="285" y="130" class="ui-hdr">Customer Name</text>
+<text x="455" y="130" class="ui-hdr">Details</text>
+<text x="645" y="130" class="ui-hdr">Total (PHP)</text>
+<text x="775" y="130" class="ui-hdr">Status</text>
+<rect x="37" y="140" width="846" height="28" fill="#DBEAFE"/>
+<line x1="37" y1="168" x2="883" y2="168" stroke="#E5E7EB" stroke-width="1"/>
+<text x="46" y="158" class="ui-text">WDF-001</text>
+<text x="145" y="158" class="ui-text">Wash-Dry-Fold</text>
+<text x="285" y="158" class="ui-text">Marco Santos</text>
+<text x="455" y="158" class="ui-text">5.5 kg</text>
+<text x="645" y="158" class="ui-text">PHP 192.50</text>
+<text x="775" y="158" class="ui-text" style="fill:#92400E;font-weight:700">READY</text>
+<rect x="37" y="168" width="846" height="28" fill="#F8FAFC"/>
+<line x1="37" y1="196" x2="883" y2="196" stroke="#E5E7EB" stroke-width="1"/>
+<text x="46" y="186" class="ui-text">DCN-001</text>
+<text x="145" y="186" class="ui-text">Dry Clean</text>
+<text x="285" y="186" class="ui-text">Elena Reyes</text>
+<text x="455" y="186" class="ui-text">2 garments</text>
+<text x="645" y="186" class="ui-text">PHP 270.00</text>
+<text x="775" y="186" class="ui-text" style="fill:#1E40AF;font-weight:700">RECEIVED</text>
+<rect x="37" y="196" width="846" height="28" fill="#FFFFFF"/>
+<line x1="37" y1="224" x2="883" y2="224" stroke="#E5E7EB" stroke-width="1"/>
+<text x="46" y="214" class="ui-text">CMF-001</text>
+<text x="145" y="214" class="ui-text">Comforter</text>
+<text x="285" y="214" class="ui-text">Carlo Mendoza</text>
+<text x="455" y="214" class="ui-text">Queen size</text>
+<text x="645" y="214" class="ui-text">PHP 240.00</text>
+<text x="775" y="214" class="ui-text" style="fill:#166534;font-weight:700">CLAIMED</text>
+<rect x="37" y="224" width="846" height="28" fill="#F8FAFC"/>
+<line x1="37" y1="252" x2="883" y2="252" stroke="#E5E7EB" stroke-width="1"/>
+<text x="46" y="242" class="ui-text">WDF-002</text>
+<text x="145" y="242" class="ui-text">Wash-Dry-Fold</text>
+<text x="285" y="242" class="ui-text">Bea Navarro</text>
+<text x="455" y="242" class="ui-text">3.0 kg</text>
+<text x="645" y="242" class="ui-text">PHP 105.00</text>
+<text x="775" y="242" class="ui-text" style="fill:#92400E;font-weight:700">READY</text>
+<rect x="37" y="252" width="846" height="28" fill="#FFFFFF"/>
+<line x1="37" y1="280" x2="883" y2="280" stroke="#E5E7EB" stroke-width="1"/>
+<text x="46" y="270" class="ui-text">DCN-002</text>
+<text x="145" y="270" class="ui-text">Dry Clean</text>
+<text x="285" y="270" class="ui-text">Paolo Villanueva</text>
+<text x="455" y="270" class="ui-text">3 garments</text>
+<text x="645" y="270" class="ui-text">PHP 390.00</text>
+<text x="775" y="270" class="ui-text" style="fill:#1E40AF;font-weight:700">RECEIVED</text>
+<rect x="36" y="412" width="95" height="28" rx="4" fill="#2563EB" stroke="#1D4ED8" stroke-width="1.2"/>
+<text x="83" y="430" class="btn-primary-text">New Order</text>
+<rect x="140" y="412" width="75" height="28" rx="4" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="177" y="430" class="btn-text">Edit</text>
+<rect x="224" y="412" width="75" height="28" rx="4" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="261" y="430" class="btn-text">Delete</text>
+<rect x="355" y="412" width="100" height="28" rx="4" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="405" y="430" class="btn-text">Mark Ready</text>
+<rect x="464" y="412" width="105" height="28" rx="4" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="516" y="430" class="btn-text">Pay &amp; Claim</text>
+<rect x="675" y="412" width="100" height="28" rx="4" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="725" y="430" class="btn-text">Summary</text>
+<rect x="784" y="412" width="100" height="28" rx="4" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="834" y="430" class="btn-text">Activity Log</text>
+<line x1="20" y1="456" x2="900" y2="456" stroke="#D1D5DB" stroke-width="1"/>
+<text x="36" y="482" class="ui-text">5 order(s) loaded  |  2 Ready for pickup  |  Pending balance: PHP 957.50</text>
+<rect x="784" y="464" width="100" height="26" rx="4" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="834" y="481" class="btn-text">Backup CSV</text>
+</svg>
