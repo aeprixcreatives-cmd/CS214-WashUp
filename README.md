@@ -13,7 +13,7 @@
 **Section and school year:** BSCS 2A, AY 2026-2027  
 **Instructor:** Allan O. Ibo, Jr., MSc  
 **Team name:** CleanCommit  
-**GitHub repository (Private):** https://github.com/aeprixcreatives-cmd/CS214-WashUp  
+**GitHub repository:** https://github.com/aeprixcreatives-cmd/CS214-WashUp  
 
 ## About the Project
 
