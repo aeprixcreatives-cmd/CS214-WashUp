@@ -1,0 +1,15 @@
+2026-12-01 09:15,CREATE,WDF-001,Wash-Dry-Fold,Marco Santos,192.50,5.5 kg drop-off
+2026-12-01 16:30,READY,WDF-001,Wash-Dry-Fold,Marco Santos,192.50,Marked ready for pickup
+2026-12-02 09:45,CREATE,DCN-001,Dry Clean,Elena Reyes,270.00,2 garments drop-off
+2026-12-02 10:00,CREATE,CMF-001,Comforter,Carlo Mendoza,240.00,Queen size drop-off
+2026-12-02 14:10,READY,CMF-001,Comforter,Carlo Mendoza,240.00,Marked ready for pickup
+2026-12-02 17:45,CLAIM,CMF-001,Comforter,Carlo Mendoza,216.00,Claimed with 10.0% discount
+2026-12-03 11:20,CREATE,WDF-002,Wash-Dry-Fold,Bea Navarro,105.00,3.0 kg drop-off
+2026-12-03 18:00,READY,WDF-002,Wash-Dry-Fold,Bea Navarro,105.00,Marked ready for pickup
+2026-12-04 08:50,CREATE,DCN-002,Dry Clean,Paolo Villanueva,390.00,3 garments drop-off
+2026-12-04 10:15,CREATE,CMF-002,Comforter,Trisha Bautista,300.00,King size drop-off
+2026-12-04 17:05,READY,CMF-002,Comforter,Trisha Bautista,300.00,Marked ready for pickup
+2026-12-05 09:05,CREATE,WDF-003,Wash-Dry-Fold,Miguel Soriano,105.00,2.0 kg drop-off
+2026-12-05 14:30,READY,WDF-003,Wash-Dry-Fold,Miguel Soriano,105.00,Marked ready for pickup
+2026-12-05 16:45,CLAIM,WDF-003,Wash-Dry-Fold,Miguel Soriano,105.00,Claimed in full
+2026-12-05 17:10,CREATE,CMF-003,Comforter,Hannah Aquino,180.00,Single size drop-off
