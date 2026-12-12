@@ -1,4 +1,7 @@
+# WashUp - Laundry Order & Pickup Manager
 
+**Demo and walkthrough video:** [Watch on YouTube](https://youtu.be/EUHGyBySYfw) (`https://youtu.be/EUHGyBySYfw`)  
+_The video is set to Public or Unlisted and was verified accessible without signing in._
 
 ## Team Information
 
@@ -206,6 +209,7 @@ WashUp/
 | Dec 6 | John Carl Arcenal | Built `MainWindow`, `ClaimPaymentDialog`, `SummaryReportDialog`, `WashUpTheme`, `WashUpQuotes`, and `Main` launcher | `src/Main.java`, `MainWindow.java`, `ClaimPaymentDialog.java`, `SummaryReportDialog.java`, `WashUpTheme.java`, `WashUpQuotes.java` |
 | Dec 6 | John Rey Cabal | Built `OrderDialog`, `ActivityLogDialog`, `ConsoleTests` (56 PASS checks), `README.md`, and screenshot verification | `OrderDialog.java`, `ActivityLogDialog.java`, `test/ConsoleTests.java`, `README.md`, `screenshots/*.png` |
 | Dec 6 | Everyone | Cross-package code review, `javac -Xlint:all -Werror` and `javadoc` audit, and fresh-unzip verification | All packages |
+| Dec 13 | All Members | Recorded 10-minute demo and codebase walkthrough video, uploaded to YouTube, and verified submission package | `README.md`, `CS214_FinalProject_CleanCommit.zip` |
 
 ## Credits and Sources
 
